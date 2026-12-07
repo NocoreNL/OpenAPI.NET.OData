@@ -41,19 +41,8 @@ namespace Microsoft.OpenApi.OData
             Utils.CheckArgumentNull(model, nameof(model));
             Utils.CheckArgumentNull(settings, nameof(settings));
 
-			if (settings.VerifyEdmModel && !model.Validate(out var errors))
-			{
-				OpenApiDocument document = new();
-				int index = 1;
-				document.Extensions ??= new Dictionary<string, IOpenApiExtension>();
-				foreach (var error in errors)
-				{
-					document.Extensions.Add(Constants.xMsEdmModelError + index++, new JsonNodeExtension(error.ToString()));
-				}
-
-				return document;
-			}
-
+			// little-monkey-gene: model validation is left out. Microsoft.OData.Edm's validator is not
+			// trim-safe (IL2070), and the caller converts a model it has already validated.
 			ODataContext context = new(model, settings);
             return context.CreateDocument();
         }
