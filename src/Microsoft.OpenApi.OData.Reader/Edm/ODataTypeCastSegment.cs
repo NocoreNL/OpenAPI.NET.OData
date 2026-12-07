@@ -12,7 +12,7 @@ namespace Microsoft.OpenApi.OData.Edm;
 /// <summary>
 /// Type cast segment.
 /// </summary>
-public class ODataTypeCastSegment : ODataSegment
+internal class ODataTypeCastSegment : ODataSegment
 {
     /// <summary>
     /// Initializes a new instance of <see cref="ODataTypeCastSegment"/> class.

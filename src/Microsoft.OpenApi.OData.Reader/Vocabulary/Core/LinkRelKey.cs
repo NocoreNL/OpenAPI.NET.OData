@@ -4,7 +4,7 @@
     /// <summary>
     /// Custom link relation type keys
     /// </summary>
-    public enum LinkRelKey
+    internal enum LinkRelKey
     {
         /// <summary>
         /// Identifies external documentation for a GET operation on an entity.

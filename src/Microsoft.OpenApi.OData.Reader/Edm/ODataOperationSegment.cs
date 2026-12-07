@@ -16,7 +16,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Operation segment
     /// </summary>
-    public class ODataOperationSegment : ODataSegment
+    internal class ODataOperationSegment : ODataSegment
     {
         /// <summary>
         /// Initializes a new instance of <see cref="ODataOperationSegment"/> class.

@@ -14,7 +14,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Navigation source (entity set or singleton) segment.
     /// </summary>
-    public class ODataNavigationSourceSegment : ODataSegment
+    internal class ODataNavigationSourceSegment : ODataSegment
     {
         /// <summary>
         /// Initializes a new instance of <see cref="ODataNavigationSourceSegment"/> class.

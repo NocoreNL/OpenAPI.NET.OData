@@ -13,7 +13,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// The $metadata segment.
     /// </summary>
-    public class ODataMetadataSegment : ODataSegment
+    internal class ODataMetadataSegment : ODataSegment
     {
         /// <inheritdoc />
         public override IEdmEntityType? EntityType => null;

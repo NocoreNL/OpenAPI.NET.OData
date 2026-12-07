@@ -17,7 +17,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Provide class for <see cref="ODataPath"/> generating.
     /// </summary>
-    public class ODataPathProvider : IODataPathProvider
+    internal class ODataPathProvider : IODataPathProvider
     {
         private Dictionary<IEdmEntityType, IList<IEdmNavigationSource>>? _allNavigationSources;
 

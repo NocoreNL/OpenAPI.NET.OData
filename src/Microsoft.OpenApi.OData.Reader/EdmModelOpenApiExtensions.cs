@@ -18,7 +18,7 @@ namespace Microsoft.OpenApi.OData
     /// <summary>
     /// Extension methods to convert <see cref="IEdmModel"/> to <see cref="OpenApiDocument"/>.
     /// </summary>
-    public static class EdmModelOpenApiExtensions
+    internal static class EdmModelOpenApiExtensions
     {
         /// <summary>
         /// Convert <see cref="IEdmModel"/> to <see cref="OpenApiDocument"/> using default settings.

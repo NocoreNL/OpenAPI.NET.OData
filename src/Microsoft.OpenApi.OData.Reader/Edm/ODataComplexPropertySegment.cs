@@ -14,7 +14,7 @@ namespace Microsoft.OpenApi.OData.Edm;
 /// <summary>
 /// Represents a property of complex type segment.
 /// </summary>
-public class ODataComplexPropertySegment : ODataSegment
+internal class ODataComplexPropertySegment : ODataSegment
 {
     /// <summary>
     /// Initializes a new instance of the <see cref="ODataComplexPropertySegment"/> class.

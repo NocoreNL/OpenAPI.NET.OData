@@ -11,7 +11,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// The interface for <see cref="ODataPath"/> provider.
     /// </summary>
-    public interface IODataPathProvider
+    internal interface IODataPathProvider
     {
         /// <summary>
         /// Can filter the <see cref="IEdmElement"/> or not.

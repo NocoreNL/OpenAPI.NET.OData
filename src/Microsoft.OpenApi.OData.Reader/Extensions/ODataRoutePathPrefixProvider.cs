@@ -10,7 +10,7 @@ namespace Microsoft.OpenApi.OData.Extensions
     /// <summary>
     /// Default implementation of <see cref="IODataRoutePathPrefixProvider"/>.
     /// </summary>
-    public class ODataRoutePathPrefixProvider : IODataRoutePathPrefixProvider
+    internal class ODataRoutePathPrefixProvider : IODataRoutePathPrefixProvider
     {
         /// <summary>
         /// Gets/sets the path prefix.

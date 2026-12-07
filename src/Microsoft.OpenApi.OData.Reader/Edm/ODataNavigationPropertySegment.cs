@@ -14,7 +14,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Navigation property segment.
     /// </summary>
-    public class ODataNavigationPropertySegment : ODataSegment
+    internal class ODataNavigationPropertySegment : ODataSegment
     {
         /// <summary>
         /// Initializes a new instance of <see cref="ODataNavigationPropertySegment"/> class.

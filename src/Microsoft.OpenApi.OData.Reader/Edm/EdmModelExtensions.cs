@@ -16,7 +16,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Extension methods for <see cref="IEdmModel"/>
     /// </summary>
-    public static class EdmModelExtensions
+    internal static class EdmModelExtensions
     {
         /// <summary>
         /// Determines whether the specified operation is UrlEscape function or not.

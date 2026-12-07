@@ -12,7 +12,7 @@ namespace Microsoft.OpenApi.OData.Edm;
 /// <summary>
 /// The $count segment.
 /// </summary>
-public class ODataDollarCountSegment : ODataSegment
+internal class ODataDollarCountSegment : ODataSegment
 {
     /// <summary>
     /// Get the static instance of $count segment.

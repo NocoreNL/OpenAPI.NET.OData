@@ -14,7 +14,7 @@ namespace Microsoft.OpenApi.OData;
 /// <summary>
 /// Convert settings.
 /// </summary>
-public class OpenApiConvertSettings
+internal class OpenApiConvertSettings
 {
     /// <summary>
     /// Gets/sets the service root.

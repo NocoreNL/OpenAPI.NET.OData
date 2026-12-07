@@ -10,7 +10,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Extension methods for <see cref="IEdmType"/>
     /// </summary>
-    public static class EdmTypeExtensions
+    internal static class EdmTypeExtensions
     {
         /// <summary>
         /// Determines whether a path parameter should be wrapped in quotes based on the type of the parameter.

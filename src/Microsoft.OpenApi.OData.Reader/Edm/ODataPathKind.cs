@@ -8,7 +8,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Enum types for Edm path.
     /// </summary>
-    public enum ODataPathKind
+    internal enum ODataPathKind
     {
         /// <summary>
         /// Represents an entity set path. for example: ~/users

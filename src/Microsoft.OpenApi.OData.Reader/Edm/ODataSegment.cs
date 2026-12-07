@@ -15,7 +15,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Segment kind.
     /// </summary>
-    public enum ODataSegmentKind
+    internal enum ODataSegmentKind
     {
         /// <summary>
         /// $metadata
@@ -81,7 +81,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Represents an OData segment. For example, an entity set segment.
     /// </summary>
-    public abstract class ODataSegment
+    internal abstract class ODataSegment
     {
         /// <summary>
         /// Gets the entity type of current segment.

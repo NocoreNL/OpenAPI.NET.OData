@@ -10,7 +10,7 @@ namespace Microsoft.OpenApi.OData.Extensions
     /// <summary>
     /// The interface for route prefix.
     /// </summary>
-    public interface IODataRoutePathPrefixProvider
+    internal interface IODataRoutePathPrefixProvider
     {
         /// <summary>
         /// The route prefix.

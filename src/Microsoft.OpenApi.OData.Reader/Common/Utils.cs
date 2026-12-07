@@ -17,7 +17,7 @@ namespace Microsoft.OpenApi.OData.Common
     /// <summary>
     /// Utilities methods
     /// </summary>
-    public static class Utils
+    internal static class Utils
     {
         /// <summary>
         /// Get the term qualified name when using the type of <typeparamref name="T"/>

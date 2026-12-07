@@ -13,7 +13,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Type cast segment.
     /// </summary>
-    public class ODataRefSegment : ODataSegment
+    internal class ODataRefSegment : ODataSegment
     {
         /// <summary>
         /// Get the static instance of $ref segment.

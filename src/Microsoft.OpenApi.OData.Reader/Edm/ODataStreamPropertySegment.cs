@@ -13,7 +13,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Property Stream segment.
     /// </summary>
-    public class ODataStreamPropertySegment : ODataSegment
+    internal class ODataStreamPropertySegment : ODataSegment
     {
         private readonly string _streamPropertyName;
         /// <summary>

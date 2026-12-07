@@ -17,7 +17,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Describes an OData path.
     /// </summary>
-    public class ODataPath : IEnumerable<ODataSegment>, IComparable<ODataPath>
+    internal class ODataPath : IEnumerable<ODataSegment>, IComparable<ODataPath>
     {
         private ODataPathKind? _pathKind;
         private string? _defaultPathItemName;

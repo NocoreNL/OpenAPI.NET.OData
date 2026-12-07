@@ -13,7 +13,7 @@ namespace Microsoft.OpenApi.OData.Edm
     /// <summary>
     /// Stream segment.
     /// </summary>
-    public class ODataStreamContentSegment : ODataSegment
+    internal class ODataStreamContentSegment : ODataSegment
     {
         /// <inheritdoc />
         public override IEdmEntityType? EntityType => null;
